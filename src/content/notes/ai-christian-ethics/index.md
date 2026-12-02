@@ -1,15 +1,17 @@
 ---
 title: AI and Christian Ethics
-date: 2026-10-20
+date: 2026-12-04
 draft: true
 image: murderbot.jpeg
 imageAlt: 'Murderbot leans its? his? head against a wall.'
 imageCaption: 'Murderbot is tired of all this.'
-summary: "I had the honor of speaking with folks at Oak Grove Presbyterian Church about a topic I've been wrestling with for a while."
+summary: "TO BE ADDED"
 tags:
   - ethics
   - Christianity
   - AI
+  - efficiency
+  - humanity
 ---
 
 On October 4, I had the privilege of speaking with some very engaged people at Oak Grove Presbyterian Church in Bloomington, Minnesota. Here are some notes and reflections, along with some materials I used to inform my talk.^[As you might expect, these views may not reflect those of any past or future employer.]
