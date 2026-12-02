@@ -115,6 +115,10 @@ td {
   padding: .5ch 1.5ch;
 }
 
+.pic-outline {
+  outline: var(--min-1px) solid currentColor;
+}
+
 .has-intro {
   border-block-end: var(--min-1px) dashed var(--accent-subtle);
   margin-block-end: calc(2lh - var(--min-1px));
