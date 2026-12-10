@@ -1,7 +1,7 @@
 ---
 title: Boxes and borders
 date: 2026-12-10
-summary: 'Fun with CSS `border-shape`, '
+summary: 'Fun with CSS `border-shape` and fallbacks on the (new) old family website.'
 tags:
   - CSS
   - design
