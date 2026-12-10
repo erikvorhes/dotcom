@@ -13,7 +13,7 @@ First up was the header, with a sign-painterly border following the letter shape
 
 ![Our names, in Bookmania bold italic, the ampersand right in the middle, and a light drop-shadow down and to the right.](./heading.png)
 
-Thanks to modern CSS, this border is pretty easy to achieve:^[These are simplified as much as possible, but you can visit the site poke around if you want _more_.]
+Thanks to modern CSS, this border is pretty easy to achieve:^[These are simplified as much as possible, but you can visit the site and poke around if you want _more_.]
 
 ```css
 h1 {
