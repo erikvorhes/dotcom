@@ -1,6 +1,6 @@
 ---
 title: Out is in, or <cite>The Odyssey</cite> and interpretation
-date: 2026-09-17
+date: 2026-12-23
 draft: true
 summary: Some thoughts on the film, gatekeeping, and related things. 
 infoSummary: |
