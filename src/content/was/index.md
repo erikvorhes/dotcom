@@ -13,8 +13,8 @@ eleventyNavigation:
 
 A portfolio of sorts? I wouldn't say I've lived that many lives, but as time goes on, I've accumulated some experience. Here are a few things of note.
 
-[Erik and Erica dot org](https://erikanderica.org/)
-  ~ The family website!
+[Erik and Erica (dot org)](https://erikanderica.org/)
+  ~ The family website! You can read a bit about the design in "[Boxes and borders](/notes/boxes-borders/)."
 
 "[Type News](http://typedia.com/blog/category/only/type-news/)"
   ~ A long-running series for Typedia, written almost entirely by [Grant Hutchinson](https://splorp.me) and me.
@@ -37,7 +37,7 @@ A portfolio of sorts? I wouldn't say I've lived that many lives, but as time goe
 
 I'm always up for talking about accessibility, typography, web development, and a number of other topics.
 
-* "AI and Christian Ethics." Oak Grove Presbyterian Church, 4 <abbr title="October">Oct</abbr>. 2026
+* "A.I. and Christian Ethics." Oak Grove Presbyterian Church, 4 <abbr title="October">Oct</abbr>. 2026, and The House of Hope Presbyterian Church, 29 <abbr title="November">Nov</abbr>. 2026.
 * "Accessibilitype!" [Web Afternoon](https://speakerdeck.com/erikvorhes/accessibilitype-web-afternoon), 4 <abbr>Oct.</abbr> 2013, and [TypeCon2013: Portl&](https://speakerdeck.com/erikvorhes/accessibilitype-typecon2013-portl-and), 25 <abbr title="August">Aug.</abbr> 2013.
 * "[Press Checks in the Age of Web Type](https://speakerdeck.com/erikvorhes/press-checks-in-the-age-of-web-type)." TypeCon2012: MKE SHIFT, 4 <abbr>Aug.</abbr> 2012.
 * "[Meet the New Web Typgraphy: Same as the Old Web Typography](https://speakerdeck.com/erikvorhes/meet-the-new-web-typography-same-as-the-old-web-typography)." <abbr title="American Institute of Graphic Arts">AIGA</abbr> Chicago: The New Web Typography, 6 <abbr>Oct.</abbr> 2011.
