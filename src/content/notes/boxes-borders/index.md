@@ -23,7 +23,7 @@ h1 {
 
 I'm using two `text-shadow`s. The first matches the background color, and behind it is a slightly thicker shadow in the color I want to follow the line of the text.
 
-I wanted to do something a bit extra for the borders on the images, however --- something that felt like it might be part of a scrapbook, maybe with the corners scooped out. Here's what I settled on:
+I wanted to do something a bit extra for the borders on the images, rather than following the edge of a rectangle --- something that felt like it might be part of a scrapbook, maybe with the corners scooped out. Here's what I settled on:
 
 ![A photo of our dogs, with a description adjacent to them. The corners of the photo have been scooped out, and there's a border that matches the text in the heading.](./dogs.png)
 
